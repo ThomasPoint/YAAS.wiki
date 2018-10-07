@@ -3,8 +3,8 @@ Welcome to the YAAS wiki!
 useful commands to run the automated tasks : 
 
 # commands to run the service
-`sudo systemctl enable rabbitmq-server`
-`sudo systemctl start rabbitmq-server`
+`sudo systemctl enable rabbitmq-server
+sudo systemctl start rabbitmq-server`
 
 # commands to run celery
 `celery -A YAAS worker -l info -B`
