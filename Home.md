@@ -9,3 +9,4 @@ useful commands to run the automated tasks :
 # commands to run celery
 `celery -A YAAS worker -l info -B`
 
+
